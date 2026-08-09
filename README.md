@@ -114,7 +114,6 @@ Beyond code, I create dev content and cultural creative projects as **CodewithLo
 
 - 📺 **YouTube** — Coding & AI tool tutorials in Hinglish (faceless format, screen recordings, AI voiceover)
 - 📸 **Instagram Reels** — CSS animation shorts, AI tool breakdowns, cinematic AI video content
-- 🕉️ **Cultural Projects** — Ganesh Chaturthi stage design & original Marathi devotional music production
 
 <br/>
 
