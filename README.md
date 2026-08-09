@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=220&section=header&text=CodeWithLord&fontSize=60&fontColor=00F0FF&fontAlignY=35&desc=Front-End%20Developer%20%7C%20AI%20Builder%20%7C%20Content%20Creator&descAlignY=55&descSize=18&animation=fadeIn" width="100%"/>
 
 <a href="https://github.com/CodewithAyushDev">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=800&color=00F0FF&center=true&vCenter=true&multiline=true&width=700&height=100&lines=Hi%2C+I'm+CodeWithLord+%F0%9F%91%8B+;React.js+%7C+Next.js+%7C+Tailwind+%7C+GSAP+Developer;Building+LeadRescue+AI+%F0%9F%9A%80;Turning+Coffee+%E2%98%95+into+Code+%F0%9F%92%BB" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=800&color=00F0FF&center=true&vCenter=true&multiline=true&width=700&height=100&lines=Hi%2C+I'm+CodeWithLord+%F0%9F%91%8B+;+%7C+React.js+%7C+Next.js+%7C+Tailwind+%7C+;Building+LeadRescue+AI+%F0%9F%9A%80;Turning+Coffee+%E2%98%95+into+Code+%F0%9F%92%BB" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -20,13 +20,11 @@
 
 ```javascript
 const CodewithLord = {
-    realName: "Ayush Rajesh Temkar",
     location: "Mumbai, Maharashtra 🇮🇳",
     education: "B.Sc. IT, University of Mumbai — CGPA 8.00",
     role: "Solo Front-End Developer & Content Creator",
     currentlyBuilding: "LeadRescue AI — AI-powered missed-call booking agent SaaS",
     languages: ["JavaScript", "Hinglish", "Marathi"],
-    funFact: "Ships production-grade code AND devotional Ganpati anthems 🎶🕉️"
 };
 ```
 
@@ -91,7 +89,6 @@ const CodewithLord = {
 |---|---|---|
 | 🤖 **LeadRescue AI** | AI-powered missed-call booking agent SaaS for trades businesses — converts missed calls into booked jobs via SMS automation | `Next.js` `Supabase` `Twilio` `OpenAI` `Stripe` |
 | 🎬 **StreamFlix** | Full-stack streaming platform with authentication and dynamic content delivery | `Next.js` `NextAuth` `REST APIs` `MongoDB` |
-| 💪 **APEX Fitness** | Premium landing page — particle canvas, custom cursor, BMI calculator, 3D tilt cards, Web Audio API | `HTML` `CSS` `JavaScript` |
 | 🌌 **3D Portfolio (In Progress)** | Cyberpunk-Neon personal portfolio with immersive 3D scenes and scroll-driven storytelling | `React Three Fiber` `GSAP` `Lenis` `Tailwind` |
 
 </div>
@@ -125,7 +122,7 @@ Beyond code, I create dev content and cultural creative projects as **CodewithLo
 
 <div align="center">
 
-<a href="#"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white"/></a>
+<a href="https://youtube.com/@codewithlord"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white"/></a>
 <a href="#"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
 <a href="#"><img src="https://img.shields.io/badge/Fiverr-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white"/></a>
 <a href="#"><img src="https://img.shields.io/badge/Upwork-14A800?style=for-the-badge&logo=upwork&logoColor=white"/></a>
